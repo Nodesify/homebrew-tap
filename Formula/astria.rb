@@ -1,10 +1,10 @@
 class Astria < Formula
   desc "Knowledge graph builder for codebases"
   homepage "https://nodesify.github.io/astria/"
-  url "https://registry.npmjs.org/@nodesify/astria/-/astria-1.7.2.tgz"
-  sha256 "153f0f354f170be4f267f82eb5c2a916aec9acfb2af16be42974873dd3926586"
+  url "https://registry.npmjs.org/@nodesify/astria/-/astria-1.7.3.tgz"
+  sha256 "1baea35d0f76a9f252393816bd7333688ce399110ddc0f756b115b1016606e0d"
   license "MIT"
-  version "1.7.2"
+  version "1.7.3"
 
   # astria ships native napi-rs binaries through npm optionalDependencies and
   # needs Node >= 22 (see README).
