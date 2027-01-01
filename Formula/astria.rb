@@ -1,10 +1,10 @@
 class Astria < Formula
   desc "Find callers and related tests for Git changes"
   homepage "https://nodesify.github.io/astria/"
-  url "https://registry.npmjs.org/@nodesify/astria/-/astria-2.2.0.tgz"
-  sha256 "b52d12327281cb840429125e041d8b070dbc8392309b5336e8a8da63fda4c660"
+  url "https://registry.npmjs.org/@nodesify/astria/-/astria-2.3.0.tgz"
+  sha256 "4ee2003fa83eee90ffe25d4022b602c1c9163e7de4541e563e8d261eecd24e19"
   license "MIT"
-  version "2.2.0"
+  version "2.3.0"
 
   # astria ships native napi-rs binaries through npm optionalDependencies and
   # needs Node >= 22 (see README).
